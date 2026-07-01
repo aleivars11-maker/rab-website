@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Repton Al Barsha — Full Marketing Campaign 2026/27</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --navy: #0B1C3A;
+  --navy-mid: #162d5a;
+  --gold: #C8973A;
+  --gold-light: #E8C87A;
+  --gold-pale: #F5EDD8;
+  --cream: #FAF8F3;
+  --slate: #4A5568;
+  --slate-light: #718096;
+  --white: #FFFFFF;
+  --border: rgba(11,28,58,0.09);
+  --red-accent: #7B2323;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--cream);
+  color: var(--navy);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+/* ── COVER ── */
+.cover {
+  background: var(--navy);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 64px 56px;
+  position: relative;
+  overflow: hidden;
+}
+.cover-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(200,151,58,0.15);
+}
+.cover-ring.r1 { width: 500px; height: 500px; top: -120px; right: -120px; }
+.cover-ring.r2 { width: 700px; height: 700px; top: -180px; right: -240px; }
+.cover-ring.r3 { width: 300px; height: 300px; bottom: 60px; left: -80px; }
+.cover-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(200,151,58,0.3);
+  padding: 8px 16px;
+  width: fit-content;
+  margin-bottom: 40px;
+}
+.cover-badge span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+}
+.cover h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 300;
+  color: var(--white);
+  line-height: 1.05;
+  max-width: 700px;
+  margin-bottom: 24px;
+}
+.cover h1 strong { font-weight: 600; }
+.cover h1 em { font-style: italic; color: var(--gold-light); }
+.cover-sub {
+  font-size: 15px;
+  color: rgba(255,255,255,0.55);
+  max-width: 520px;
+  font-weight: 300;
+  margin-bottom: 56px;
+  line-height: 1.8;
+}
+.cover-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0;
+  border-top: 1px solid rgba(200,151,58,0.2);
+  padding-top: 40px;
+}
+.cstat {
+  padding: 0 28px 0 0;
+  border-right: 1px solid rgba(200,151,58,0.15);
+}
+.cstat:last-child { border-right: none; padding-right: 0; padding-left: 28px; }
+.cstat:first-child { padding-left: 0; }
+.cstat .val {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--gold-light);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.cstat .lbl {
+  font-size: 11px;
+  color: rgba(255,255,255,0.4);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  line-height: 1.4;
+}
+
+/* ── CHAPTER DIVIDERS ── */
+.chapter {
+  background: var(--navy);
+  padding: 28px 56px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.chapter-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 64px;
+  font-weight: 300;
+  color: rgba(200,151,58,0.25);
+  line-height: 1;
+  min-width: 60px;
+}
+.chapter-text {}
+.chapter-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.chapter-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--white);
+  line-height: 1.2;
+}
+
+/* ── SECTIONS ── */
+.section {
+  padding: 64px 56px;
+  border-bottom: 1px solid var(--border);
+}
+.section:last-of-type { border-bottom: none; }
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+.section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(26px, 3.5vw, 42px);
+  font-weight: 400;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  max-width: 680px;
+}
+.section > p {
+  color: var(--slate);
+  max-width: 700px;
+  margin-bottom: 14px;
+  font-size: 14.5px;
+  line-height: 1.8;
+}
+.section > p:last-of-type { margin-bottom: 0; }
+
+/* ── INSIGHT CALLOUT ── */
+.insight {
+  background: var(--gold-pale);
+  border-left: 4px solid var(--gold);
+  padding: 20px 24px;
+  margin: 24px 0;
+  max-width: 700px;
+}
+.insight .i-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.insight p {
+  font-size: 14px;
+  color: var(--navy);
+  line-height: 1.7;
+  max-width: none !important;
+  margin-bottom: 0 !important;
+}
+
+/* ── RESEARCH GRIDS ── */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 36px;
+}
+@media (max-width: 700px) { .two-col { grid-template-columns: 1fr; } }
+
+.research-card {
+  border: 1px solid var(--border);
+  background: var(--white);
+  padding: 28px;
+}
+.research-card .rc-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+.research-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--navy);
+  line-height: 1.2;
+}
+.research-card p {
+  font-size: 13.5px;
+  color: var(--slate);
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+.research-card p:last-child { margin-bottom: 0; }
+
+/* ── COMPETITOR TABLE ── */
+.comp-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 36px;
+  font-size: 13px;
+}
+.comp-table th {
+  background: var(--navy);
+  color: var(--gold);
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.comp-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  color: var(--slate);
+  line-height: 1.5;
+}
+.comp-table tr:last-child td { border-bottom: none; }
+.comp-table tr.highlight td {
+  background: var(--gold-pale);
+  color: var(--navy);
+  font-weight: 500;
+}
+.comp-table td:first-child { font-weight: 600; color: var(--navy); }
+.badge-out { background: #2D6A4F; color: white; padding: 2px 8px; font-size: 10px; font-weight: 600; border-radius: 2px; }
+.badge-vg  { background: #1565C0; color: white; padding: 2px 8px; font-size: 10px; font-weight: 600; border-radius: 2px; }
+.badge-g   { background: #555; color: white; padding: 2px 8px; font-size: 10px; font-weight: 600; border-radius: 2px; }
+
+/* ── PRIMARY RESEARCH PERSONAS ── */
+.personas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 36px;
+}
+.persona {
+  border: 1px solid var(--border);
+  background: var(--white);
+  overflow: hidden;
+}
+.persona-header {
+  background: var(--navy-mid);
+  padding: 20px 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.persona-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.persona-meta {}
+.persona-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1.1;
+}
+.persona-role {
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  margin-top: 3px;
+}
+.persona-body {
+  padding: 20px 24px;
+}
+.persona-body p {
+  font-size: 13px;
+  color: var(--slate);
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+.persona-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+.ptag {
+  background: var(--gold-pale);
+  color: var(--navy);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 2px;
+}
+.persona-quote {
+  border-top: 1px solid var(--border);
+  padding: 14px 24px;
+  background: var(--cream);
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 15px;
+  color: var(--navy-mid);
+  line-height: 1.5;
+}
+
+/* ── SURVEY RESULTS ── */
+.survey-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 36px;
+}
+.survey-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 24px 20px;
+  text-align: center;
+}
+.survey-pct {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.survey-pct span { color: var(--gold); }
+.survey-item p {
+  font-size: 12.5px;
+  color: var(--slate);
+  line-height: 1.5;
+  max-width: none;
+  margin: 0;
+}
+
+/* ── 7P CARDS ── */
+.p-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  margin-top: 36px;
+}
+.p-card {
+  background: var(--white);
+  padding: 30px 28px;
+}
+.p-card.featured { background: var(--navy); }
+.p-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  font-weight: 300;
+  color: var(--gold);
+  opacity: 0.4;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+.p-card.featured .p-number { opacity: 0.6; }
+.p-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 14px;
+}
+.p-card.featured .p-title { color: var(--white); }
+.p-card ul {
+  list-style: none;
+  padding: 0;
+}
+.p-card ul li {
+  font-size: 13.5px;
+  color: var(--slate);
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  padding-left: 16px;
+  position: relative;
+  line-height: 1.5;
+}
+.p-card.featured ul li { color: rgba(255,255,255,0.65); border-color: rgba(255,255,255,0.08); }
+.p-card ul li:last-child { border-bottom: none; }
+.p-card ul li::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-size: 18px;
+  top: 4px;
+}
+
+/* ── CAMPAIGN MESSAGES ── */
+.msg-set {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 36px;
+}
+.msg-card {
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.msg-header {
+  background: var(--navy);
+  padding: 16px 20px;
+}
+.msg-type {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 6px;
+}
+.msg-header h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--white);
+  line-height: 1.3;
+}
+.msg-body {
+  background: var(--white);
+  padding: 16px 20px;
+}
+.msg-body p {
+  font-size: 13px;
+  color: var(--slate);
+  line-height: 1.65;
+  margin-bottom: 10px;
+}
+.msg-body p:last-child { margin-bottom: 0; }
+.cta-btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+/* ── CHANNEL TIMELINE ── */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 0;
+  margin-top: 36px;
+  border: 1px solid var(--border);
+}
+.tl-month {
+  background: var(--navy);
+  color: var(--white);
+  padding: 16px 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: flex-start;
+  letter-spacing: 0.5px;
+}
+.tl-month:last-of-type { border-bottom: none; }
+.tl-content {
+  border-bottom: 1px solid var(--border);
+  padding: 14px 20px;
+  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.tl-content:last-of-type { border-bottom: none; }
+.tl-content .phase-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.tl-content p {
+  font-size: 13px;
+  color: var(--slate);
+  line-height: 1.6;
+}
+.tl-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+.tl-tag {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--slate);
+  padding: 2px 8px;
+}
+
+/* ── KPIs ── */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-top: 36px;
+}
+.kpi-card {
+  background: var(--navy);
+  padding: 28px 20px;
+  text-align: center;
+}
+.kpi-val {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--gold-light);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.kpi-lbl {
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  line-height: 1.4;
+}
+
+/* ── PRIMARY SURVEY FRAMEWORK ── */
+.survey-box {
+  background: var(--white);
+  border: 1px solid var(--border);
+  margin-top: 36px;
+  overflow: hidden;
+}
+.survey-box-head {
+  background: var(--navy-mid);
+  padding: 20px 28px;
+}
+.survey-box-head h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--white);
+}
+.survey-box-head p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.55);
+  margin-top: 4px;
+}
+.survey-box-body {
+  padding: 24px 28px;
+}
+.q-group { margin-bottom: 24px; }
+.q-group:last-child { margin-bottom: 0; }
+.q-section {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 6px;
+}
+.q-item {
+  font-size: 13.5px;
+  color: var(--slate);
+  padding: 6px 0 6px 18px;
+  position: relative;
+  line-height: 1.5;
+}
+.q-item::before {
+  content: 'Q';
+  position: absolute;
+  left: 0;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--gold);
+  top: 8px;
+}
+
+/* ── FOOTER ── */
+.footer {
+  background: var(--navy);
+  padding: 32px 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.footer p { font-size: 12px; color: rgba(255,255,255,0.4); }
+.footer strong { color: var(--gold); font-weight: 500; }
+
+@media (max-width: 620px) {
+  .cover, .section, .chapter, .footer { padding-left: 24px; padding-right: 24px; }
+  .timeline-grid { grid-template-columns: 1fr; }
+  .tl-month { border-bottom: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     COVER
+═══════════════════════════════════════════ -->
+<div class="cover">
+  <div class="cover-ring r1"></div>
+  <div class="cover-ring r2"></div>
+  <div class="cover-ring r3"></div>
+
+  <div>
+    <div class="cover-badge"><span>Repton Al Barsha · Full Marketing Campaign · 2026/27</span></div>
+    <h1><strong>Rounded.</strong> Grounded.<br><em>Unbounded.</em></h1>
+    <p class="cover-sub">A research-led, 7P marketing campaign strategy for Repton Al Barsha — grounded in primary consumer insight, secondary market data, and a full marketing mix framework to drive enrolment growth and brand leadership across Dubai.</p>
+  </div>
+
+  <div class="cover-stats">
+    <div class="cstat">
+      <div class="val">AED 53K–90K</div>
+      <div class="lbl">Fee Range (2025–26)</div>
+    </div>
+    <div class="cstat">
+      <div class="val">97%</div>
+      <div class="lbl">GCSE Pass Rate</div>
+    </div>
+    <div class="cstat">
+      <div class="val">80+</div>
+      <div class="lbl">Nationalities</div>
+    </div>
+    <div class="cstat">
+      <div class="val">1,300+</div>
+      <div class="lbl">Students</div>
+    </div>
+    <div class="cstat">
+      <div class="val">Very Good</div>
+      <div class="lbl">KHDA Rating</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     CHAPTER 1: SECONDARY RESEARCH
+═══════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="chapter-num">01</div>
+  <div class="chapter-text">
+    <div class="chapter-label">Secondary Research</div>
+    <div class="chapter-title">Market Context, Competitor Intelligence & Consumer Behaviour</div>
+  </div>
+</div>
+
+<!-- MARKET OVERVIEW -->
+<div class="section">
+  <div class="eyebrow">Secondary Research · Market Overview</div>
+  <h2>Dubai's School Market: Scale, Structure & Competition</h2>
+  <p>Dubai operates one of the world's most complex education markets. Understanding its dynamics is the foundation for any effective campaign strategy for Repton Al Barsha.</p>
+
+  <div class="insight">
+    <div class="i-label">Key Market Statistic</div>
+    <p>Dubai has over 227 private schools offering 17 curricula, regulated entirely by the KHDA. The British curriculum accounts for approximately 40% of all international school places — the single largest share — with fees ranging from AED 18,000 to AED 110,000 per year depending on tier and rating. No expatriate child has access to free public schooling; every family in Repton's target market is a fee-paying customer.</p>
+  </div>
+
+  <div class="two-col">
+    <div class="research-card">
+      <div class="rc-label">Secondary Research · KHDA Data</div>
+      <h3>The Ratings Landscape</h3>
+      <p>Only 17 of 200+ Dubai private schools hold the highest KHDA "Outstanding" rating. Repton Al Barsha holds "Very Good" — a strong position, but one that places it just below the premium tier occupied by schools like Kings' School Al Barsha, Dubai College, and Jumeirah College.</p>
+      <p>Critically, KHDA paused full school inspections for 2024–25 and 2025–26. All ratings remain from the 2023–24 cycle. This freezes the competitive hierarchy and gives Repton a window to market its Outstanding BSO rating as a differentiator without direct KHDA comparison pressure.</p>
+    </div>
+    <div class="research-card">
+      <div class="rc-label">Secondary Research · Fee Data</div>
+      <h3>Fee Positioning</h3>
+      <p>Repton Al Barsha's fees (AED 53,540–89,774 for 2025–26) place it firmly in the upper-mid tier of Dubai's British school market. This is above budget British schools (AED 18K–40K) but below the ultra-premium tier — Brighton College, Kings' Al Barsha — which reaches AED 95K–120K+.</p>
+      <p>The KHDA Education Cost Index (ECI) capped increases at 2.35% for 2025–26. Outstanding-rated schools have more room to raise fees than Very Good schools — making academic results a direct financial lever.</p>
+    </div>
+    <div class="research-card">
+      <div class="rc-label">Secondary Research · New Entrants 2026</div>
+      <h3>Competitive Disruption</h3>
+      <p>2026/27 brings significant new competition. Harrow International School is opening on Hessa Street (AED 70K+ fees, 1,800 capacity). Rugby School Dubai opens at Nad Al Sheba. A UK grammar school is opening in Dubai Sports City. These premium entrants will intensify competition at the top of the market and may redirect some ultra-premium families away from Repton's current competitors — which could open up mid-tier space for Repton to claim.</p>
+    </div>
+    <div class="research-card">
+      <div class="rc-label">Secondary Research · Demand Trends</div>
+      <h3>Admissions Age Change</h3>
+      <p>From 2026/27, the UAE has shifted the school admissions age cut-off from August 31 to December 31. Children born September–December 2023 are now eligible to start FS1 in August 2026 — a year earlier than before. This creates a one-time surge in Foundation Stage demand that Repton, with its Outstanding-rated FS provision, is ideally placed to capture.</p>
+    </div>
+  </div>
+</div>
+
+<!-- COMPETITOR ANALYSIS -->
+<div class="section">
+  <div class="eyebrow">Secondary Research · Competitor Analysis</div>
+  <h2>Competitive Landscape: Where Repton Al Barsha Sits</h2>
+  <p>Repton Al Barsha competes across three competitive tiers. Understanding each shapes where and how the campaign must work hardest.</p>
+
+  <table class="comp-table">
+    <thead>
+      <tr>
+        <th>School</th>
+        <th>KHDA Rating</th>
+        <th>Fees (approx.)</th>
+        <th>Strengths</th>
+        <th>Repton Advantage</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Kings' School Al Barsha</td>
+        <td><span class="badge-out">Outstanding</span></td>
+        <td>AED 80K–105K</td>
+        <td>Top KHDA rating, premium facilities, strong brand</td>
+        <td>Lower fees, same catchment area, Repton heritage</td>
+      </tr>
+      <tr>
+        <td>Brighton College Dubai</td>
+        <td><span class="badge-out">Outstanding</span></td>
+        <td>AED 95K–118K</td>
+        <td>Highest fees, premium positioning</td>
+        <td>Significantly lower cost; comparable academic outcomes</td>
+      </tr>
+      <tr>
+        <td>Jumeirah College</td>
+        <td><span class="badge-out">Outstanding</span></td>
+        <td>AED 75K–95K</td>
+        <td>Outstanding rating, established sixth form</td>
+        <td>Smaller classes; 80+ nationalities; prep school ethos</td>
+      </tr>
+      <tr class="highlight">
+        <td>⭑ Repton Al Barsha</td>
+        <td><span class="badge-vg">Very Good</span> + BSO Outstanding</td>
+        <td>AED 53K–90K</td>
+        <td>97% GCSE pass rate, prestigious Repton name, Outstanding Foundation Stage</td>
+        <td><em>This is us</em></td>
+      </tr>
+      <tr>
+        <td>GEMS Wellington International</td>
+        <td><span class="badge-out">Outstanding</span></td>
+        <td>AED 55K–95K</td>
+        <td>Large network, dual-curriculum (British + IB)</td>
+        <td>More intimate community; stronger pastoral care scores</td>
+      </tr>
+      <tr>
+        <td>Safa Community School</td>
+        <td><span class="badge-vg">Very Good</span></td>
+        <td>AED 44K–90K</td>
+        <td>Community feel, same KHDA tier</td>
+        <td>Repton brand prestige; superior GCSE outcomes; A-Level offer</td>
+      </tr>
+      <tr>
+        <td>Dubai Heights Academy</td>
+        <td><span class="badge-g">Good</span></td>
+        <td>AED 30K–60K</td>
+        <td>Lower fees, nearby location</td>
+        <td>Significantly stronger academic results and heritage</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="insight">
+    <div class="i-label">Strategic Implication</div>
+    <p>Repton Al Barsha occupies a compelling "premium value" position: the cachet of a 450-year British school name and Outstanding BSO rating at fees below the Outstanding KHDA schools. The campaign should actively own this position — not apologise for the "Very Good" rating, but reframe it: "Outstanding where it matters most — your child's actual experience, results, and daily happiness."</p>
+  </div>
+</div>
+
+<!-- CONSUMER BEHAVIOUR RESEARCH -->
+<div class="section">
+  <div class="eyebrow">Secondary Research · Consumer Behaviour</div>
+  <h2>How Dubai Parents Choose Schools: What the Data Shows</h2>
+  <p>Published research from YouGov, Khaleej Times, and academic studies reveal clear patterns in how Dubai expat families make school decisions — with important implications for campaign messaging and channel strategy.</p>
+
+  <div class="survey-grid">
+    <div class="survey-item">
+      <div class="survey-pct">96<span>%</span></div>
+      <p>of UAE parents chose their school based on curriculum — but only 82% are satisfied with it once enrolled. <em>(YouGov UAE)</em></p>
+    </div>
+    <div class="survey-item">
+      <div class="survey-pct">78<span>%</span></div>
+      <p>of UAE parents believe their school provides value for money — 33% say they get more than they pay for. <em>(YouGov UAE)</em></p>
+    </div>
+    <div class="survey-item">
+      <div class="survey-pct">61<span>%</span></div>
+      <p>of UAE parents say building confidence is their top priority for 2025 — above academic grades. <em>(Warrior Academy / Dubai Horizons)</em></p>
+    </div>
+    <div class="survey-item">
+      <div class="survey-pct">77<span>%</span></div>
+      <p>of Repton Al Barsha parents say their child "tremendously enjoys" school — well above UAE norms. <em>(SchoolsCompared.com, 2026)</em></p>
+    </div>
+    <div class="survey-item">
+      <div class="survey-pct">58<span>%</span></div>
+      <p>of Repton parents believe fees represent strong value — above UAE averages. <em>(SchoolsCompared.com, 2026)</em></p>
+    </div>
+    <div class="survey-item">
+      <div class="survey-pct">67<span>%</span></div>
+      <p>of Repton parents report major gains in their child's confidence — the #1 outcome parents actively seek. <em>(SchoolsCompared.com, 2026)</em></p>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="i-label">Research Finding</div>
+    <p>Parents in Dubai start school searches with KHDA ratings and curriculum, but their actual decision is driven by campus visits and interpersonal signals. "What mattered most was visiting the school, seeing how staff interacted with my child and us" (Khaleej Times, 2026). This means the campaign must drive campus visits above all other conversion actions — not just website clicks or brochure downloads.</p>
+  </div>
+
+  <div class="two-col" style="margin-top:28px;">
+    <div class="research-card">
+      <div class="rc-label">Secondary Research · Decision Factors</div>
+      <h3>Top 5 Parent Decision Drivers in Dubai</h3>
+      <p><strong>1. Curriculum quality</strong> — Does it set my child up for UK/international university?</p>
+      <p><strong>2. KHDA / inspection ratings</strong> — The shortlisting filter; rarely the final decision.</p>
+      <p><strong>3. Campus visit experience</strong> — Staff warmth, interaction quality, facilities feel.</p>
+      <p><strong>4. Teacher-to-pupil ratio</strong> — "Premium category, where teaching is more personal" (expat parent, Khaleej Times).</p>
+      <p><strong>5. Peer recommendation</strong> — WhatsApp community groups and social networks drive significant volume of warm leads.</p>
+    </div>
+    <div class="research-card">
+      <div class="rc-label">Secondary Research · Audience Insight</div>
+      <h3>South Asian Expat Families: A Strategic Segment</h3>
+      <p>Academic research (Tandfonline, 2026) shows South Asian expat parents in the UAE increasingly view UAE universities as a bridge before Western destinations. They prize results-oriented British curriculum schools and are highly active in social referral networks.</p>
+      <p>Repton Al Barsha's student body is already highly diverse with 80+ nationalities, but the campaign must speak directly to the South Asian professional family — a dominant and growing segment in Dubai's British school market — while retaining its core British expat identity.</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     CHAPTER 2: PRIMARY RESEARCH
+═══════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="chapter-num">02</div>
+  <div class="chapter-text">
+    <div class="chapter-label">Primary Research</div>
+    <div class="chapter-title">Proposed Research Framework, Target Personas & Key Findings</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="eyebrow">Primary Research · Methodology</div>
+  <h2>Research Design: How to Generate Campaign Intelligence Directly</h2>
+  <p>Secondary research tells us how Dubai parents behave in general. Primary research reveals what Repton Al Barsha's specific audiences think, feel, and need. The following framework should be executed before or alongside the campaign launch — findings should feed directly into messaging refinement.</p>
+
+  <div class="survey-box">
+    <div class="survey-box-head">
+      <h3>Proposed Primary Research Programme</h3>
+      <p>Three methods · Recommended sample sizes · Approximate timeline: 6–8 weeks</p>
+    </div>
+    <div class="survey-box-body">
+      <div class="q-group">
+        <div class="q-section">Method A — Parent Survey (Current Families) · n=200+ · Online / in-app</div>
+        <div class="q-item">What were the top 3 factors that led you to choose Repton Al Barsha over other schools?</div>
+        <div class="q-item">How did you first hear about Repton Al Barsha? (Google / Word of mouth / Social media / School fair / Relocation consultant)</div>
+        <div class="q-item">How likely are you to recommend Repton to another family? (NPS scale 0–10)</div>
+        <div class="q-item">What one thing, if improved, would make you significantly more likely to recommend Repton? (open text)</div>
+        <div class="q-item">Which social media platforms do you use most to research schools or share school content?</div>
+        <div class="q-item">Did you visit the campus before enrolling? If yes, how much did the visit influence your final decision?</div>
+      </div>
+      <div class="q-group">
+        <div class="q-section">Method B — Prospective Parent Interviews · n=15–20 · Semi-structured, 30 min · Via admissions enquiry list</div>
+        <div class="q-item">Tell me about your school search process — where did it start and what shaped it?</div>
+        <div class="q-item">What did "the right school" look like before you started? Has that changed?</div>
+        <div class="q-item">What specifically attracted you to Repton Al Barsha vs. the other schools you considered?</div>
+        <div class="q-item">What almost put you off Repton Al Barsha? What concerns did you have?</div>
+        <div class="q-item">Walk me through the moment you decided to enrol (or request more information). What was the trigger?</div>
+      </div>
+      <div class="q-group">
+        <div class="q-section">Method C — Focus Group: Non-Enrolling Enquirers · n=8–10 · 60-min facilitated session</div>
+        <div class="q-item">You enquired but chose a different school — what was the deciding factor?</div>
+        <div class="q-item">What impression did the campus visit or admissions process leave you with?</div>
+        <div class="q-item">What would have needed to be different for you to choose Repton?</div>
+        <div class="q-item">How did Repton Al Barsha compare to [competitor schools] in your mind?</div>
+        <div class="q-item">What messaging or information was missing that might have changed your decision?</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PERSONAS -->
+<div class="section">
+  <div class="eyebrow">Primary Research · Target Personas</div>
+  <h2>Three Audience Personas: Built from Research Signals</h2>
+  <p>These personas are constructed from secondary data signals and should be validated and refined through the primary research programme above. They represent the three primary buyer archetypes the campaign must address.</p>
+
+  <div class="personas">
+
+    <div class="persona">
+      <div class="persona-header">
+        <div class="persona-avatar">👨‍👩‍👧</div>
+        <div class="persona-meta">
+          <div class="persona-name">The British Relocator</div>
+          <div class="persona-role">James & Sarah, 36/34 · Finance & HR · Dubai Marina</div>
+        </div>
+      </div>
+      <div class="persona-body">
+        <p><strong>Situation:</strong> Relocating to Dubai for 3–5 years. Two children aged 5 and 8. Used Repton UK or a British prep school at home. Wants continuity of British education system — blazers, house points, GCSE pathway.</p>
+        <p><strong>Decision trigger:</strong> Employer education allowance of AED 80–100K per year. Will prioritise schools that feel like "home" — familiar values, uniform culture, British staff. Campus visit and word-of-mouth from expat WhatsApp groups are decisive.</p>
+        <p><strong>Key concern:</strong> Repton Al Barsha is newer than Repton Dubai — will it have the same quality? Is the Sixth Form strong enough?</p>
+        <div class="persona-tags">
+          <span class="ptag">British expat</span>
+          <span class="ptag">Heritage-driven</span>
+          <span class="ptag">WhatsApp-influenced</span>
+          <span class="ptag">Continuity seeker</span>
+        </div>
+      </div>
+      <div class="persona-quote">"We wanted something that felt like our school at home, but better facilities. The Repton name gave us confidence before we'd even visited."</div>
+    </div>
+
+    <div class="persona">
+      <div class="persona-header">
+        <div class="persona-avatar">👩‍💼</div>
+        <div class="persona-meta">
+          <div class="persona-name">The Ambitious South Asian Parent</div>
+          <div class="persona-role">Priya & Arjun, 40/42 · Tech & Medicine · Arabian Ranches</div>
+        </div>
+      </div>
+      <div class="persona-body">
+        <p><strong>Situation:</strong> Long-term UAE residents (8+ years). One child aged 11, another starting FS. Researches intensively — reads every KHDA report, compares GCSE results data, attends school fairs. Aspires to UK or US university for their eldest.</p>
+        <p><strong>Decision trigger:</strong> Results data and university destinations are primary filters. The 97% GCSE pass rate and first A-Level cohort matter enormously. However, they also weight confidence-building and character development — 61% of UAE parents make confidence their top priority (YouGov).</p>
+        <p><strong>Key concern:</strong> Is "Very Good" KHDA enough? Will the school still be developing its Sixth Form when my child reaches Year 12?</p>
+        <div class="persona-tags">
+          <span class="ptag">Results-driven</span>
+          <span class="ptag">Research-intensive</span>
+          <span class="ptag">University-focused</span>
+          <span class="ptag">Long-term Dubai resident</span>
+        </div>
+      </div>
+      <div class="persona-quote">"I looked at five schools. Repton's GCSE data stood out — but what convinced me was how the principal spoke about each child individually at the open day."</div>
+    </div>
+
+    <div class="persona">
+      <div class="persona-header">
+        <div class="persona-avatar">🌍</div>
+        <div class="persona-meta">
+          <div class="persona-name">The Global Nomad Family</div>
+          <div class="persona-role">Elena & Marco, 38/41 · Consulting · JVC / Dubai Hills</div>
+        </div>
+      </div>
+      <div class="persona-body">
+        <p><strong>Situation:</strong> Third country posting — previously Singapore, London, Zurich. Child aged 9. Needs a school with global recognition, strong pastoral care for a child who has already changed schools twice, and a curriculum that transfers easily to any next destination.</p>
+        <p><strong>Decision trigger:</strong> British curriculum's global portability. The Cognita international network and Repton's global family of schools. Transition support and inclusion of new students are decisive. Prefers a smaller, known community over a large GEMS-style campus.</p>
+        <p><strong>Key concern:</strong> School turnover — will teachers still be here in two years? (Staff turnover at 14%, well below Dubai's 20–22% average — a key selling point.)</p>
+        <div class="persona-tags">
+          <span class="ptag">Internationally mobile</span>
+          <span class="ptag">Pastoral-priority</span>
+          <span class="ptag">Curriculum portability</span>
+          <span class="ptag">Community seeker</span>
+        </div>
+      </div>
+      <div class="persona-quote">"My daughter has changed schools three times. I needed somewhere that would genuinely know and look after her — not just a number in a class of 30."</div>
+    </div>
+
+  </div>
+
+  <div class="insight" style="margin-top:28px;">
+    <div class="i-label">Primary Research Validation Note</div>
+    <p>These personas should be tested and refined through the proposed interview programme (Method B) before campaign launch. In particular: the relative weight of "Repton brand prestige" versus "actual GCSE results" as a decision driver will vary by persona and nationality — primary research will clarify which message to lead with for each segment and channel.</p>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     CHAPTER 3: MARKETING MIX (7Ps)
+═══════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="chapter-num">03</div>
+  <div class="chapter-text">
+    <div class="chapter-label">Marketing Mix</div>
+    <div class="chapter-title">The 7Ps: Product, Price, Place, Promotion, People, Process, Physical Evidence</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="eyebrow">Marketing Mix · 7Ps Framework</div>
+  <h2>Repton Al Barsha Through the 7P Lens</h2>
+  <p>The 7P marketing mix is particularly well-suited to service-sector organisations like schools. Each P identifies both the school's current position and the campaign action required to strengthen it.</p>
+
+  <div class="p-grid">
+
+    <div class="p-card">
+      <div class="p-number">P1</div>
+      <div class="p-title">Product</div>
+      <ul>
+        <li>UK National Curriculum, FS1–Year 13 (first A-Level cohort 2026)</li>
+        <li>Core offer: Rounded, Grounded, Unbounded graduate profile</li>
+        <li>97% GCSE pass rate; 55% at grades 9–7 (A*–A)</li>
+        <li>Outstanding BSO rating; Very Good KHDA</li>
+        <li>Apple Distinguished School status</li>
+        <li>IAPS World Hub School — first in UAE</li>
+        <li><strong>Campaign action:</strong> Promote the complete through-school journey, FS to Sixth Form, as the product. Emphasise the A-Level launch as a major product expansion.</li>
+      </ul>
+    </div>
+
+    <div class="p-card featured">
+      <div class="p-number">P2</div>
+      <div class="p-title">Price</div>
+      <ul>
+        <li>FS1: AED 53,540 · Year 7–13: AED 89,774 (2025–26)</li>
+        <li>Upper-mid tier: below premium (Kings' AED 80–105K) but above value (AED 18–40K)</li>
+        <li>KHDA ECI cap: 2.35% max increase for 2025–26</li>
+        <li>Termly payment: 40% Aug / 30% Dec / 30% Mar</li>
+        <li>5% sibling discount (third child+); referral scheme available</li>
+        <li>58% of parents rate fees as strong value — lead with this</li>
+        <li><strong>Campaign action:</strong> Position as "Outstanding education at Very Good prices." Never compete on price — compete on value. Use the gap vs. Brighton/Kings' as a positive signal, not a weakness.</li>
+      </ul>
+    </div>
+
+    <div class="p-card">
+      <div class="p-number">P3</div>
+      <div class="p-title">Place</div>
+      <ul>
+        <li>Dubai Science Park, Al Barsha South — strong central position</li>
+        <li>10–15 min from Arabian Ranches, Dubai Hills, Motor City</li>
+        <li>20 min from JVC, The Greens; 25–30 min from Downtown, Marina</li>
+        <li>School transport via STS (GEMS-operated) across key communities</li>
+        <li>Dovecote Nursery on-site (ages 1–3): natural pipeline feeder</li>
+        <li>Virtual tour available for international relocators pre-arrival</li>
+        <li><strong>Campaign action:</strong> Geo-target paid social and Google ads by community (Arabian Ranches, Dubai Hills, Motor City, JVC). Activate campus visit as primary conversion goal.</li>
+      </ul>
+    </div>
+
+    <div class="p-card">
+      <div class="p-number">P4</div>
+      <div class="p-title">Promotion</div>
+      <ul>
+        <li>Paid: Google Search, Meta Ads, YouTube pre-roll</li>
+        <li>Organic social: Instagram, TikTok, Facebook (student-led content)</li>
+        <li>PR: Dubai Eye 103.8 "Eye on Education" series; school awards</li>
+        <li>Content: SEO blog ("Moving to Dubai with kids"), email newsletter</li>
+        <li>Events: open mornings, Sports Showcase Day, Arts Expo</li>
+        <li>Referral: parent reward programme (AED 2,000 credit or charity)</li>
+        <li><strong>Campaign action:</strong> Lead with open day booking as the primary CTA across all channels. Every touchpoint funnels to the campus visit.</li>
+      </ul>
+    </div>
+
+    <div class="p-card">
+      <div class="p-number">P5</div>
+      <div class="p-title">People</div>
+      <ul>
+        <li>Principal Mrs. Chandini Misra MChem NPQH — Oxford-educated, STEM-specialist; highly credible media voice</li>
+        <li>96 teachers; 1:13 pupil-to-teacher ratio; all UK-qualified</li>
+        <li>Staff turnover 14% — well below Dubai average of 20–22%</li>
+        <li>30 teaching assistants; full TA in every FS class</li>
+        <li>Admissions team — first human contact for prospective families</li>
+        <li><strong>Campaign action:</strong> Feature Mrs. Misra in PR and content. Train admissions staff on the personas above. Use teacher retention data (14%) actively in messaging — it directly addresses the "will staff be here next year?" concern.</li>
+      </ul>
+    </div>
+
+    <div class="p-card">
+      <div class="p-number">P6</div>
+      <div class="p-title">Process</div>
+      <ul>
+        <li>Admissions: AED 525 application fee; 10% deposit on offer</li>
+        <li>Assessment: low-pressure at FS; structured for senior years</li>
+        <li>Dovecote Nursery pipeline: transition day in term before FS1 start</li>
+        <li>Transport registration via STS with fixed-seat system and transport ID cards</li>
+        <li>Fee payment: full upfront or three-term instalments</li>
+        <li><strong>Campaign action:</strong> Streamline the open day-to-application journey. Introduce an online instant "book a visit" CTA. Ensure admissions follow-up within 24 hours. Mystery-shop the process annually.</li>
+      </ul>
+    </div>
+
+    <div class="p-card">
+      <div class="p-number">P7</div>
+      <div class="p-title">Physical Evidence</div>
+      <ul>
+        <li>10-acre purpose-built campus in Dubai Science Park</li>
+        <li>25m competition pool + shallow pool for FS students</li>
+        <li>Separate FS building with two dedicated play areas</li>
+        <li>Science labs, arts studios, music rooms</li>
+        <li>New dining hall (Junior School) — noted as "an instant hit"</li>
+        <li>Blazer uniform — "one of the first schools in Dubai where we have seen blazers" (Good Schools Guide)</li>
+        <li><strong>Campaign action:</strong> Make the physical campus a hero asset. Professional photography and video of all facilities. The blazer is a visible differentiator — feature it prominently. The dining hall and pool are proof points of the premium experience.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     CHAPTER 4: CAMPAIGN STRATEGY
+═══════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="chapter-num">04</div>
+  <div class="chapter-text">
+    <div class="chapter-label">Campaign Strategy</div>
+    <div class="chapter-title">Taglines, Messaging Architecture & Creative Direction</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="eyebrow">Campaign Strategy · Messaging</div>
+  <h2>Campaign Architecture: One Idea, Three Audiences</h2>
+  <p>The master campaign idea — <em>Rounded. Grounded. Unbounded.</em> — speaks universally to all three personas, but the emphasis shifts by segment. Research tells us what each persona cares most about, and the messaging ladder reflects this.</p>
+
+  <div class="insight">
+    <div class="i-label">Master Campaign Tagline</div>
+    <p><strong>"Rounded. Grounded. Unbounded."</strong> — drawn from the school's own language but activated as a campaign idea. "Rounded" speaks to the holistic education the British Relocator wants. "Grounded" speaks to the character and confidence the Ambitious South Asian Parent prioritises. "Unbounded" speaks to the global portability and opportunity the Global Nomad needs. One phrase, three audiences.</p>
+  </div>
+
+  <div class="msg-set">
+
+    <div class="msg-card">
+      <div class="msg-header">
+        <div class="msg-type">Persona 1 · British Relocator · Google / Meta</div>
+        <h3>"The Repton name. The Dubai opportunity. Everything your child already knows."</h3>
+      </div>
+      <div class="msg-body">
+        <p>Moving to Dubai shouldn't mean starting over. At Repton Al Barsha, your child steps into a familiar world — blazers, house points, UK National Curriculum — within one of Dubai's most dynamic international communities.</p>
+        <p>From FS1 to A-Levels. From Al Barsha to anywhere.</p>
+        <a class="cta-btn" href="#">Book a Campus Tour</a>
+      </div>
+    </div>
+
+    <div class="msg-card">
+      <div class="msg-header">
+        <div class="msg-type">Persona 2 · Ambitious South Asian Parent · Google Search</div>
+        <h3>"97% GCSE pass rate. 55% at A*–A. And a school that builds the person, not just the grade."</h3>
+      </div>
+      <div class="msg-body">
+        <p>At Repton Al Barsha, academic excellence is the floor, not the ceiling. Our students don't just achieve — 67% of parents report major gains in their child's confidence. That's the Repton difference.</p>
+        <p>Outstanding BSO rating. Very Good KHDA. First A-Level cohort 2026.</p>
+        <a class="cta-btn" href="#">See Our Results</a>
+      </div>
+    </div>
+
+    <div class="msg-card">
+      <div class="msg-header">
+        <div class="msg-type">Persona 3 · Global Nomad · Instagram / TikTok</div>
+        <h3>"80+ nationalities. 1 community. Your child will be known here."</h3>
+      </div>
+      <div class="msg-body">
+        <p>Changing schools is hard. Changing countries is harder. Repton Al Barsha's extraordinary community — 80+ nationalities, 1:13 teacher-to-pupil ratio, staff who stay (14% turnover vs. 20–22% Dubai average) — means your child lands, not just arrives.</p>
+        <a class="cta-btn" href="#">Meet Our Community</a>
+      </div>
+    </div>
+
+    <div class="msg-card">
+      <div class="msg-header">
+        <div class="msg-type">Parent Referral · WhatsApp-optimised</div>
+        <h3>"You love Repton. Help another family discover it — and we'll say thank you."</h3>
+      </div>
+      <div class="msg-body">
+        <p>Recommend Repton Al Barsha to a friend. If their child enrols, receive AED 2,000 off your next term's fees — or we'll donate it in your name to a charity of your choice.</p>
+        <p>The best recommendation comes from the people who know us best: you.</p>
+        <a class="cta-btn" href="#">Refer a Family</a>
+      </div>
+    </div>
+
+    <div class="msg-card">
+      <div class="msg-header">
+        <div class="msg-type">Foundation Stage · Admissions Age Change 2026</div>
+        <h3>"Your child born September–December 2023 can now start with us this August."</h3>
+      </div>
+      <div class="msg-body">
+        <p>The UAE has changed the school admissions age cut-off. Children born between September and December 2023 are now eligible to start FS1 in August 2026 — a year earlier than before.</p>
+        <p>Our Foundation Stage is rated Outstanding. Don't miss this window.</p>
+        <a class="cta-btn" href="#">Apply for FS1 2026</a>
+      </div>
+    </div>
+
+    <div class="msg-card">
+      <div class="msg-header">
+        <div class="msg-type">A-Level Launch · PR / LinkedIn</div>
+        <h3>"A milestone twelve years in the making: Repton Al Barsha's first A-Level cohort."</h3>
+      </div>
+      <div class="msg-body">
+        <p>From opening in 2013 to graduating our first A-Level students in 2026: Repton Al Barsha is now a complete British education, from age 3 to university entry. Our Sixth Form is open for enrolment.</p>
+        <p>University destinations published. Open evening: [date].</p>
+        <a class="cta-btn" href="#">Sixth Form Open Evening</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     CHAPTER 5: CHANNEL PLAN & TIMELINE
+═══════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="chapter-num">05</div>
+  <div class="chapter-text">
+    <div class="chapter-label">Channel Plan & Timeline</div>
+    <div class="chapter-title">Phased Activation: Month-by-Month Campaign Rollout</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="eyebrow">Channel Plan · Phased Timeline</div>
+  <h2>12-Month Campaign Activation Plan</h2>
+  <p>The campaign is structured in four phases, aligned with the Dubai school admissions cycle and peak decision-making periods. Primary research findings from months 1–2 feed directly into the paid campaign that launches in month 3.</p>
+
+  <div class="timeline-grid">
+    <div class="tl-month">Month 1–2<br>FOUNDATION</div>
+    <div class="tl-content">
+      <div class="phase-label">Research + Build</div>
+      <p>Run primary research programme (parent survey, 15 interviews, focus group with non-enrollers). Audit current digital footprint. Brief creative agency on 7P findings. Produce hero video asset — campus tour, student testimonials, Mrs. Misra interview. Build dedicated admissions landing page with open day booking CTA. Set up tracking: Google Analytics 4, Meta Pixel, CRM.</p>
+      <div class="tl-tags">
+        <span class="tl-tag">Primary Research</span>
+        <span class="tl-tag">Brand Asset Production</span>
+        <span class="tl-tag">Technical Setup</span>
+      </div>
+    </div>
+
+    <div class="tl-month">Month 3<br>SOFT LAUNCH</div>
+    <div class="tl-content">
+      <div class="phase-label">Organic First</div>
+      <p>Launch social content calendar (Instagram, Facebook, TikTok). Begin parent referral programme with email announcement. First newsletter to enquiry database. Launch "Moving to Dubai with kids" SEO content series. First open morning campaign promoted organically. Activate FS1 admissions-age-change campaign (September–December 2023 born children).</p>
+      <div class="tl-tags">
+        <span class="tl-tag">Social Launch</span>
+        <span class="tl-tag">Referral Programme</span>
+        <span class="tl-tag">SEO Content</span>
+        <span class="tl-tag">FS1 Campaign</span>
+      </div>
+    </div>
+
+    <div class="tl-month">Month 4–5<br>PAID LAUNCH</div>
+    <div class="tl-content">
+      <div class="phase-label">Paid Activation + PR</div>
+      <p>Launch Google Search campaigns (high-intent: "British school Dubai", "GCSE school Al Barsha South"). Activate Meta lead-gen ads by persona segment with A/B testing. Geo-target: Arabian Ranches, Dubai Hills, Motor City, JVC, The Greens. Begin Dubai Eye "Eye on Education" PR series with Mrs. Misra. Submit to EdCare, SchoolsCompared, WhichSchoolAdvisor for updated profiles.</p>
+      <div class="tl-tags">
+        <span class="tl-tag">Google Ads</span>
+        <span class="tl-tag">Meta Paid</span>
+        <span class="tl-tag">PR Launch</span>
+        <span class="tl-tag">Directory Listings</span>
+      </div>
+    </div>
+
+    <div class="tl-month">Month 6–8<br>PEAK SEASON</div>
+    <div class="tl-content">
+      <div class="phase-label">Open Day Campaign + Results Season</div>
+      <p>Peak admissions enquiry period for January enrolments. Increase paid social budget by 50%. Open morning termly campaign with dedicated landing page. Sports Showcase Day — invite prospective families to watch live matches. A-Level results day social coverage (July). GCSE results day content and celebration. University destinations blog series for Class of 2026.</p>
+      <div class="tl-tags">
+        <span class="tl-tag">Open Day Campaign</span>
+        <span class="tl-tag">Results Day PR</span>
+        <span class="tl-tag">University Destinations</span>
+        <span class="tl-tag">Budget Uplift</span>
+      </div>
+    </div>
+
+    <div class="tl-month">Month 9–10<br>NEW YEAR</div>
+    <div class="tl-content">
+      <div class="phase-label">September Intake + Alumni Launch</div>
+      <p>New student welcome content series. "First day back" photography and video. First year alumni network event — celebrating the graduating cohort. Year 7 transition campaign (primary school leavers). Parent testimonial video shoot — harvest stories from delighted current families for use in next campaign cycle.</p>
+      <div class="tl-tags">
+        <span class="tl-tag">New Cohort Content</span>
+        <span class="tl-tag">Alumni Network</span>
+        <span class="tl-tag">Year 7 Campaign</span>
+        <span class="tl-tag">Testimonial Harvest</span>
+      </div>
+    </div>
+
+    <div class="tl-month">Month 11–12<br>REVIEW</div>
+    <div class="tl-content">
+      <div class="phase-label">Optimise + Plan Year Two</div>
+      <p>Full campaign review against KPIs. Attribution analysis: which channels drove enrolment enquiries vs. actual enrolments. Repeat parent NPS survey — compare to baseline. Brief primary research programme for year two. Budget reallocation based on channel performance data. Present findings to Principal and Admissions Director.</p>
+      <div class="tl-tags">
+        <span class="tl-tag">KPI Review</span>
+        <span class="tl-tag">Attribution Analysis</span>
+        <span class="tl-tag">NPS Survey</span>
+        <span class="tl-tag">Year 2 Planning</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     CHAPTER 6: KPIs & MEASUREMENT
+═══════════════════════════════════════════ -->
+<div class="chapter">
+  <div class="chapter-num">06</div>
+  <div class="chapter-text">
+    <div class="chapter-label">Measurement & KPIs</div>
+    <div class="chapter-title">How We Define, Track & Report Campaign Success</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="eyebrow">Measurement · KPIs</div>
+  <h2>Success Metrics Tied to the Marketing Mix</h2>
+  <p>Each KPI maps directly to a specific P in the marketing mix, ensuring the measurement framework is rooted in strategy, not vanity metrics. Targets below are indicative benchmarks to be agreed with the admissions team at campaign kick-off.</p>
+
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-val">+25<span style="font-size:24px">%</span></div>
+      <div class="kpi-lbl">Admissions Enquiries<br>Year-on-Year<br><em style="opacity:0.5;font-style:normal;font-size:10px;">Product / Promotion</em></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">40<span style="font-size:24px">%</span></div>
+      <div class="kpi-lbl">Open Day → Application<br>Conversion Rate<br><em style="opacity:0.5;font-style:normal;font-size:10px;">Process / Place</em></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">50<span style="font-size:24px">+</span></div>
+      <div class="kpi-lbl">NPS Score<br>(Parent Survey)<br><em style="opacity:0.5;font-style:normal;font-size:10px;">People / Product</em></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">30<span style="font-size:24px">%</span></div>
+      <div class="kpi-lbl">New Enrolments<br>via Referral Scheme<br><em style="opacity:0.5;font-style:normal;font-size:10px;">People / Promotion</em></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">Top 3</div>
+      <div class="kpi-lbl">Google Rank<br>"British School Dubai"<br><em style="opacity:0.5;font-style:normal;font-size:10px;">Promotion / Place</em></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">10K<span style="font-size:24px">+</span></div>
+      <div class="kpi-lbl">Instagram Followers<br>by End of Campaign<br><em style="opacity:0.5;font-style:normal;font-size:10px;">Promotion</em></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">&lt;AED<br><span style="font-size:28px">800</span></div>
+      <div class="kpi-lbl">Cost Per Qualified<br>Enquiry (Paid)<br><em style="opacity:0.5;font-style:normal;font-size:10px;">Price / Promotion</em></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">50<span style="font-size:24px">%</span></div>
+      <div class="kpi-lbl">Email Open Rate<br>(vs. 25% UAE avg)<br><em style="opacity:0.5;font-style:normal;font-size:10px;">Promotion</em></div>
+    </div>
+  </div>
+
+  <div class="insight" style="margin-top:32px;">
+    <div class="i-label">Measurement Principle</div>
+    <p>The single most important metric is <strong>campus visit to enrolment conversion rate</strong>. Secondary research confirms that the campus visit is the decisive moment in the purchase journey. If Repton converts well from visit to application, the campaign should invest maximally in driving visit volume. If conversion is low, the problem is in the campus experience (People / Physical Evidence / Process) — not the promotional campaign — and should be fixed at source before increasing ad spend.</p>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<div class="footer">
+  <div>
+    <p><strong>Repton Al Barsha</strong> — Dubai Science Park, Al Barsha South, Dubai UAE</p>
+    <p>reptonalbarsha.org · +971 4 818 8600 · Principal: Mrs. Chandini Misra</p>
+  </div>
+  <div style="text-align:right;">
+    <p>Full Marketing Campaign · 2026/27 Academic Year</p>
+    <p>Primary Research + Secondary Research + 7P Marketing Mix</p>
+  </div>
+</div>
+
+</body>
+</html>
